@@ -1,0 +1,10 @@
+# Only track public distribution files. This does not filter browser uploads.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/policy.signed.json
+!/privacy.html
+!/terms.html
+!/privacy.md
+!/terms.md
