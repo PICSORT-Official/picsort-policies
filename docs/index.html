@@ -4,25 +4,48 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+<meta name="description" content="PIC'SORT의 사진 관리, 외부 AI 이용, Plus 구독과 개인정보 보호에 관한 안내입니다.">
 <title>PIC'SORT · 이용 안내</title>
 <style>*{box-sizing:border-box}html{scroll-padding-top:1.4rem;background:#fbfcfa;color:#192521;-webkit-text-size-adjust:100%}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR',sans-serif;line-height:1.85;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.017em}
 :root{--muted:#52645e;--line:#d7e1dc;--green:#00624d;--pale:#e8f4ee}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:.23em}a:hover{text-decoration-thickness:2px}a:focus-visible,input:focus-visible,button:focus-visible,textarea:focus-visible{outline:3px solid #b66c00;outline-offset:4px}header{border-bottom:1px solid var(--line);background:#fff}.bar,main,footer{width:min(90%,790px);margin:auto}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;flex-wrap:wrap}.logo,a.logo{font-size:1.22rem;font-weight:900;letter-spacing:-.045em;color:#15281e;text-decoration:none}.logo:before{content:"";display:inline-block;width:.64em;height:.64em;background:var(--green);transform:rotate(-12deg);margin-right:10px;border-radius:20%}.bar nav{display:flex;gap:20px;font-size:.88rem}.bar nav a{text-decoration:none;color:var(--muted);padding:4px 0}.bar nav a[aria-current=page]{font-weight:750;color:var(--green);box-shadow:inset 0 -2px var(--green)}
-.intro{padding:46px 0 22px}.eyebrow,.num,.tag{font-weight:750;color:var(--green);font-size:.8rem;letter-spacing:.07em}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.85rem,5vw,2.65rem);line-height:1.3;letter-spacing:-.06em;margin:9px 0 18px}.meta{font-size:.87rem;color:var(--muted)}.lead{font-size:1.09rem;line-height:1.75;margin:22px 0 0}.panel,.note,.draft{padding:18px 21px;border-radius:12px;margin:16px 0;background:var(--pale)}.draft{color:#643e10;background:#fff2da;font-size:.93rem;border:1px solid #e7c891}.draft b,.panel b{display:block;margin-bottom:4px}.panel{margin:0 0 22px}.panel p{margin:5px 0}.toc{border:1px solid var(--line);border-radius:12px;padding:18px 21px;background:white;margin:0 0 34px}.toc ol{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:0;list-style:none;margin:8px 0 0}.toc a{display:flex;align-items:baseline;gap:11px;font-size:.94rem;line-height:1.5;padding:8px 0;text-decoration:none}.toc a:hover{text-decoration:underline}.num{font-variant-numeric:tabular-nums}
+.intro{padding:46px 0 22px}.eyebrow,.num,.tag{font-weight:750;color:var(--green);font-size:.8rem;letter-spacing:.07em}h1,h2,h3,p{margin:0}h1{font-size:clamp(1.85rem,5vw,2.65rem);line-height:1.3;letter-spacing:-.06em;margin:9px 0 18px}.meta{font-size:.87rem;color:var(--muted)}.lead{font-size:1.09rem;line-height:1.75;margin:22px 0 0}.panel,.note{padding:18px 21px;border-radius:12px;margin:16px 0;background:var(--pale)}.panel b{display:block;margin-bottom:4px}.panel{margin:0 0 22px}.panel p{margin:5px 0}.toc{border:1px solid var(--line);border-radius:12px;padding:18px 21px;background:white;margin:0 0 34px}.toc ol{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;padding:0;list-style:none;margin:8px 0 0}.toc a{display:flex;align-items:baseline;gap:11px;font-size:.94rem;line-height:1.5;padding:8px 0;text-decoration:none}.toc a:hover{text-decoration:underline}.num{font-variant-numeric:tabular-nums}
 section{border-top:1px solid var(--line);padding:32px 0 30px}h2{font-size:1.36rem;letter-spacing:-.042em;line-height:1.52;margin:0 0 14px}h2 .num{display:block;margin-bottom:4px}h3{margin:1.5em 0 .4em;font-size:1.04rem}p+p,section p,section li{margin-top:.62em}ul,ol{margin:12px 0 0;padding-left:1.4em}li::marker{color:var(--green);font-weight:bold}.block{border:1px solid var(--line);padding:18px 20px;border-radius:12px;background:#fff;margin-top:14px}.block h3{margin:0 0 5px}.block p{font-size:.95rem}.more{font-size:.89rem;color:var(--muted)}footer{margin-top:12px;border-top:2px solid #18392f;padding:20px 0 50px;display:flex;gap:8px 16px;justify-content:space-between;flex-wrap:wrap;font-size:.91rem}.jump{display:flex;text-decoration:none;justify-content:space-between;align-items:center;gap:15px;padding:23px;border-radius:12px;background:white;border:1px solid var(--line);margin:14px 0}.jump:hover{border-color:var(--green)}.jump b{font-size:1.2rem}.jump small{display:block;font-size:.91rem;color:var(--muted);margin-top:4px}.jump span:last-child{font-size:1.4rem}.extra{white-space:pre-line}strong{font-weight:750}.skip{position:absolute;left:-100vw}.skip:focus{left:1rem;top:1rem;z-index:5;background:#fff;padding:10px}
-@media(max-width:630px){.intro{padding:30px 0 18px}.toc ol{grid-template-columns:1fr}.toc,.panel,.draft,.note,.block{padding:16px}h2{font-size:1.23rem}.bar{gap:5px 14px;padding:12px 0}.bar nav{gap:14px;font-size:.81rem}.logo,a.logo{font-size:1.06rem}.lead{font-size:1.02rem}section{padding:25px 0}body{line-height:1.78}.jump{padding:18px}}
-@media print{html{background:white;color:black}header,.toc,.skip,.top{display:none}main,footer{width:100%}body{font-size:10pt;line-height:1.56}.intro,section{padding:12px 0}.draft{border:2px solid #655}.block,.note{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}}</style></head>
+@media(max-width:630px){.intro{padding:30px 0 18px}.toc ol{grid-template-columns:1fr}.toc,.panel,.note,.block{padding:16px}h2{font-size:1.23rem}.bar{gap:5px 14px;padding:12px 0}.bar nav{gap:14px;font-size:.81rem}.logo,a.logo{font-size:1.06rem}.lead{font-size:1.02rem}section{padding:25px 0}body{line-height:1.78}.jump{padding:18px}}
+@media print{html{background:white;color:black}header,.toc,.skip,.top{display:none}main,footer{width:100%}body{font-size:10pt;line-height:1.56}.intro,section{padding:12px 0}.block,.note{break-inside:avoid}h1,h2,h3{break-after:avoid}a{color:inherit}}
+.infolinks{display:flex;flex-wrap:wrap;gap:6px 20px;line-height:1.7;margin:10px 0 2px}
+.infolinks a{font-weight:650;font-size:.95rem;padding:4px 0}
+.label{font-size:.81rem;color:var(--green);font-weight:750;letter-spacing:.025em}
+.quick{margin:23px 0 28px}
+.quick a.jump{margin:12px 0;padding:21px 23px}
+.quick a.jump:hover,.quick a.jump:focus-visible{background:#f2faf6}
+.quick .jump b{display:block;line-height:1.5}
+.choice{border-top:1px solid var(--line);display:grid;grid-template-columns:7.4em 1fr;gap:5px 12px;padding:15px 0;line-height:1.7}
+.choice dt{font-weight:bold;color:var(--green)}.choice dd{margin:0}
+.facts{margin:18px 0 0}.facts .choice:last-child{padding-bottom:3px}
+.home{padding:6px 0 28px}.home h2{margin:0 0 10px}
+.note strong:first-child{color:#064e3f}
+@media(max-width:480px){.choice{display:block}.choice dd{margin-top:3px}.quick a.jump{padding:17px}.infolinks{gap:3px 14px}.bar nav a{padding:8px 0}}
+@media print{.infolinks{display:none}.choice{break-inside:avoid}}
+</style></head>
 <body id="top"><a class="skip" href="#main">본문으로 건너뛰기</a>
 <header><div class="bar"><a class="logo" href="index.html">PIC'SORT</a><nav aria-label="문서 선택"><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></nav></div></header>
 <main id="main">
 <div class="intro"><div class="eyebrow">GUIDE &nbsp; / &nbsp; ANDROID</div>
-<h1>이용 안내</h1><div class="meta">Croissant79 &nbsp; · &nbsp; <span id="effective">검토본 &nbsp; 2026년 12월 31일</span></div>
-<p class="lead">PIC'SORT는 사진을 주제별로 정리하고, 비슷한 사진과 정리 후보를 찾아주는 Android 앱입니다. 기본 정리와 선택형 AI 분석의 차이, 구독과 데이터 삭제 방법을 확인하세요.</p></div>
-<aside class="draft"><b>공개 전 검토본</b>시행일과 외부 서비스의 처리 조건을 확인 중입니다. 이 문서는 아직 시행되지 않았습니다.</aside>
-
-<a class="jump" href="privacy.html"><span><b>개인정보처리방침</b><small>기기 저장, 사진 전송, 동의 철회와 삭제 요청</small></span><span aria-hidden="true">→</span></a>
-<a class="jump" href="terms.html"><span><b>이용약관</b><small>이용 연령, 사진 관리, AI 비용과 Plus 구독</small></span><span aria-hidden="true">→</span></a>
-<div class="note">앱은 만 14세부터, 외부 AI는 만 18세부터 이용할 수 있습니다. 각 AI 서비스의 계정·이용 목적 제한이 추가로 적용됩니다.</div>
-<p class="more">PIC'SORT · Android · com.picsort.app</p><br>
+<h1>이용 안내</h1><div class="meta">Croissant79 &nbsp; · &nbsp; <span id="effective">시행일 <time datetime="2026-12-31">2026년 12월 31일</time></span></div>
+<p class="lead">사진을 정리할 때 어떤 정보가 기기에 남는지, 외부 AI를 언제 사용하는지, Plus 구독은 어떻게 관리하는지 확인하세요.</p></div>
+<nav class="quick" aria-label="문서 바로가기">
+<a class="jump" href="privacy.html"><span><b>개인정보처리방침</b><small>사진 접근과 전송, 기록 보관, 동의 철회와 삭제</small></span><span aria-hidden="true">→</span></a>
+<a class="jump" href="terms.html"><span><b>이용약관</b><small>서비스 이용 조건, AI 사용료, Plus 결제와 환급</small></span><span aria-hidden="true">→</span></a>
+</nav>
+<div class="panel"><b>자주 찾는 항목</b><div class="infolinks">
+<a href="privacy.html#control">AI 전송 중단</a><a href="privacy.html#rights">개인정보 삭제 요청</a><a href="terms.html#stop">구독 취소</a><a href="terms.html#refund">환불 신청</a>
+</div></div>
+<div class="home"><h2>이용 전 알아두세요</h2>
+<dl class="facts">
+<div class="choice"><dt>사진 관리</dt><dd>만 14세부터 이용할 수 있습니다. 사진 열람과 중복 비교는 기기에서 처리합니다.</dd></div>
+<div class="choice"><dt>외부 AI</dt><dd>만 18세 이상으로 제공사의 이용 조건을 충족한 경우에만 직접 연결할 수 있습니다. 사진 분석에는 별도 동의가 필요합니다.</dd></div>
+<div class="choice"><dt>Plus 구독</dt><dd>월간 또는 연간 결제로 앱의 추가 기능을 이용합니다. 외부 AI 사용료는 별도로 청구될 수 있습니다.</dd></div>
+</dl></div>
 </main>
 <footer><span>PIC'SORT 고객지원팀(Croissant79)<br><a href="mailto:picsort.support@gmail.com">picsort.support@gmail.com</a></span><a class="top" href="#top">맨 위로 ↑</a></footer>
 </body></html>
